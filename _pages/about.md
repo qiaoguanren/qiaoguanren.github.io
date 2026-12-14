@@ -16,11 +16,11 @@ redirect_from:
 {% assign url = gsDataBaseUrl | append: "google-scholar-stats/gs_data_shieldsio.json" %}
 
 <span class='anchor' id='about-me'></span>
-**Working Experience and Education**: Now I study at the <a href="https://www.cuhk.edu.cn/en">School of Data Science, Chinese University of Hong Kong, Shenzhen</a> (CUHK-SZ), as a computer science fourth-year PhD candidate under the supervision of Prof <a href='https://guiliang.me/'>Guiliang Liu</a>. I have received my Bachelor's degree from the <a href="https://www.bupt.edu.cn/">School of Computer Science and Technology, Beijing University of Posts and Telecommunications</a> (BUPT). I am currently interning at JD Technology.
+**Working Experience and Education**: Now I study at the <a href="https://www.cuhk.edu.cn/en">School of Data Science, Chinese University of Hong Kong, Shenzhen</a> (CUHK-SZ), as a computer science fourth-year PhD candidate under the supervision of Prof <a href='https://guiliang.me/'>Guiliang Liu</a>. I have received my Bachelor's degree from the <a href="https://www.bupt.edu.cn/">School of Computer Science and Technology, Beijing University of Posts and Telecommunications</a> (BUPT). I am currently interning at JD cloud Technology.
 
 **Research Interests**: Reinforcement Learning and the related topics, including: <br />
         ● Real-World Reinforcement Learning<br />
-        ● Embodied Agent System<br />
+        ● Robot Use Agent<br />
         ● Humanoid Loco-manipulation
 
 My work has been published in top-tier international AI conferences such as ICLR, ICML, and NeurIPS. Please feel free to communicate and cooperate via email or <a href="images/wechat.png">WeChat</a>.
@@ -101,16 +101,6 @@ $*$ denotes equal contribiton, $\dagger$ denotes corresponding author
 -	**Guanren Qiao**, Sixu Lin, Ronglai Zuo, Zhizheng Wu, Kui Jia, Guiliang Liu$^\dagger$
 -	SignBot: Learning Human-to-Humanoid Sign Language Interaction (*ICRA* 2026) 
 - [[paper]](https://arxiv.org/abs/2505.24266) [[code]](https://github.com/qiaoguanren/Signbot) [[demo]](https://qiaoguanren.github.io/SignBot-demo/)
-
-</div>
-</div>
-
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2026</div><img src='images/HWC-loco.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
--	Sixu Lin, **Guanren Qiao**, Yunxin Tai, Ang Li, Kui Jia, Guiliang Liu$^\dagger$
--	HWC-Loco: A Hierarchical Whole-Body Control Approach to Robust Humanoid Locomotion (*ICLR* 2026)
-- [[paper]](https://arxiv.org/abs/2503.00923) [[code]](https://github.com/Simonlinsx/HWC_Loco/tree/main) [[demo]](https://simonlinsx.github.io/HWC_Loco/)
 
 </div>
 </div>
@@ -375,7 +365,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
 # 🖋️ Service
 - Conference Reviewer:
-  - AAAI (2024, 2026), ICLR (2026), ICCV (2025), NeurIPS (2025, 2026), ICRA (2026)
+  - AAAI (2024, 2026), ICLR (2026), ICCV (2025), NeurIPS (2025, 2026), ICRA (2026), CVPR (2027)
 - Journal Reviewer:
   - IEEE Transactions on Artificial Intelligence (T-AI)
   - Robotics and Computer-Integrated Manufacturing (RCIM)
