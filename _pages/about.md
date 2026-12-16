@@ -20,8 +20,7 @@ redirect_from:
 
 **Research Interests**: Reinforcement Learning and the related topics, including: <br />
         ● Real-World Reinforcement Learning<br />
-        ● Robot Use Agent<br />
-        ● Humanoid Loco-manipulation
+        ● Robot Use Agent
 
 My work has been published in top-tier international AI conferences such as ICLR, ICML, and NeurIPS. Please feel free to communicate and cooperate via email or <a href="images/wechat.png">WeChat</a>.
 
@@ -80,7 +79,7 @@ $*$ denotes equal contribiton, $\dagger$ denotes corresponding author
 
 -	**Guanren Qiao**, Ruixiang Ouyang, Sheng Xu, Yueci Deng, Yunxin Tai, Kui Jia, Guiliang Liu $^\dagger$
 -	Semantics-to-Contact: A Stagewise Framework for Robust Contact-Rich Manipulation (*NeurIPS* 2026) 
-- [[paper]](https://openreview.net/pdf?id=gUco1fy8uO) [[code]]() [[demo]](https://edem-ai.github.io/S2C/)
+- [[paper]](https://openreview.net/pdf?id=gUco1fy8uO) [[code]](https://github.com/EDEM-AI/FTC-S2C) [[demo]](https://edem-ai.github.io/S2C/)
   
 </div>
 </div>
@@ -90,7 +89,7 @@ $*$ denotes equal contribiton, $\dagger$ denotes corresponding author
 
 -	**Guanren Qiao**, Ruixiang Ouyang, Sheng Xu, Ruixing Jin, Yueci Deng, Yunxin Tai, Kui Jia, Guiliang Liu$^\dagger$
 -	Focus-Then-Contact: Speeding Up Robotic Contact-Rich Task Learning with Affordance-Guided Real-World Residual Reinforcement Learning (*ICML* 2026) 
-- [[paper]](https://openreview.net/pdf?id=536wLPu3Xp) [[code]]() [[demo]](https://edem-ai.github.io/FTC-website/)
+- [[paper]](https://openreview.net/pdf?id=536wLPu3Xp) [[code]](https://github.com/EDEM-AI/FTC-S2C) [[demo]](https://edem-ai.github.io/FTC-website/)
   
 </div>
 </div>
