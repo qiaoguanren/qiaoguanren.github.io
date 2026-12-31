@@ -54,7 +54,7 @@ My work has been published in top-tier international AI conferences such as ICLR
 
 <span class='anchor' id='-xl'></span>
 
-# 📝 Representive Publications
+# 📝 Representative Publications
 
 $*$ denotes equal contribiton, $\dagger$ denotes corresponding author
 
